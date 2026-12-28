@@ -1,5 +1,11 @@
 <!-- Modifications © 2025 Magic Systems. -->
 
+## 4.3.40
+
+### Patch Changes
+
+- Allow connectWalletconnect to open a specific wallet's QR or iOS handoff, with an Oath Wallet preset.
+
 ## 4.3.39
 
 ### Patch Changes
