@@ -35,7 +35,6 @@ export type SKWallets = {
   [WalletOption.COSMOSTATION]: typeof cosmostationWallet;
   [WalletOption.CTRL]: typeof ctrlWallet;
   [WalletOption.EIP6963]: typeof evmWallet;
-  [WalletOption.EXODUS]: typeof passkeysWallet;
   [WalletOption.FREIGHTER]: typeof freighterWallet;
   [WalletOption.KEEPKEY]: typeof keepkeyWallet;
   [WalletOption.KEEPKEY_BEX]: typeof keepkeyBexWallet;
@@ -74,7 +73,6 @@ export type SKWalletsSupportedChains = {
   [WalletOption.COSMOSTATION]: typeof cosmostationWallet.connectCosmostation.supportedChains;
   [WalletOption.CTRL]: typeof ctrlWallet.connectCtrl.supportedChains;
   [WalletOption.EIP6963]: typeof evmWallet.connectEVMWallet.supportedChains;
-  [WalletOption.EXODUS]: typeof passkeysWallet.connectPasskeys.supportedChains;
   [WalletOption.FREIGHTER]: typeof freighterWallet.connectFreighter.supportedChains;
   [WalletOption.KEEPKEY]: typeof keepkeyWallet.connectKeepkey.supportedChains;
   [WalletOption.KEEPKEY_BEX]: typeof keepkeyBexWallet.connectKeepkeyBex.supportedChains;

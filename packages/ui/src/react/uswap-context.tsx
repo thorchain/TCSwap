@@ -82,10 +82,6 @@ export const useUSwap = () => {
             await uSwap?.connectKeplr?.(chains);
             break;
 
-          case WalletOption.EXODUS:
-            await uSwap?.connectExodus?.(chains);
-            break;
-
           case WalletOption.BRAVE:
             await uSwap?.connectBrave?.(chains);
             break;

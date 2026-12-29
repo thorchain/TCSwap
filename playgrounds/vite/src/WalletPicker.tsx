@@ -37,7 +37,7 @@ type Props = {
   skClient?: USwapClient;
 };
 
-const walletOptions = Object.values(WalletOption).filter((o) => ![WalletOption.EXODUS].includes(o));
+const walletOptions = Object.values(WalletOption);
 
 export const availableChainsByWallet = {
   [WalletOption.BITGET]: BITGET_SUPPORTED_CHAINS,
@@ -47,7 +47,6 @@ export const availableChainsByWallet = {
   [WalletOption.COSMOSTATION]: [],
   [WalletOption.CTRL]: CTRL_SUPPORTED_CHAINS,
   [WalletOption.EIP6963]: EVMChains,
-  [WalletOption.EXODUS]: PASSKEYS_SUPPORTED_CHAINS,
   [WalletOption.KEEPKEY]: KEEPKEY_SUPPORTED_CHAINS,
   [WalletOption.KEEPKEY_BEX]: KEEPKEY_BEX_SUPPORTED_CHAINS,
   [WalletOption.KEPLR]: KEPLR_SUPPORTED_CHAINS,

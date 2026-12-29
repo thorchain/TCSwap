@@ -68,7 +68,7 @@ export const getWeb3WalletMethods = async ({
   const signer = await provider.getSigner();
   const toolbox = await getEvmToolbox(chain, { provider, signer });
 
-  // No switch on connect (one prompt per chain in Brave and Exodus); wrapped methods switch on demand.
+  // No switch on connect (one prompt per chain in Brave); wrapped methods switch on demand.
   return prepareNetworkSwitch({
     chain,
     networkParams: toolbox.getNetworkParams(),

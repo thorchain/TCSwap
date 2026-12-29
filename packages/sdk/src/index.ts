@@ -23,7 +23,6 @@ import { braveWallet } from "@tcswap/wallets/brave";
 import { coinbaseWallet } from "@tcswap/wallets/coinbase";
 import { ctrlWallet } from "@tcswap/wallets/ctrl";
 import { evmWallet } from "@tcswap/wallets/evm-extensions";
-import { exodusWallet } from "@tcswap/wallets/exodus";
 import { keepkeyWallet } from "@tcswap/wallets/keepkey";
 import { keepkeyBexWallet } from "@tcswap/wallets/keepkey-bex";
 import { keplrWallet } from "@tcswap/wallets/keplr";
@@ -69,7 +68,6 @@ export {
   coinbaseWallet,
   ctrlWallet,
   evmWallet,
-  exodusWallet,
   keepkeyBexWallet,
   keepkeyWallet,
   keplrWallet,
@@ -108,7 +106,6 @@ export const defaultWallets = {
   ...coinbaseWallet,
   ...ctrlWallet,
   ...evmWallet,
-  ...exodusWallet,
   ...keepkeyBexWallet,
   ...keepkeyWallet,
   ...keplrWallet,

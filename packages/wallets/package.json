@@ -102,12 +102,6 @@
       "require": "./dist/evm-extensions.cjs",
       "types": "./dist/types/evm-extensions.d.ts"
     },
-    "./exodus": {
-      "bun": "./src/exodus.ts",
-      "default": "./dist/exodus.js",
-      "require": "./dist/exodus.cjs",
-      "types": "./dist/types/exodus.d.ts"
-    },
     "./freighter": {
       "bun": "./src/freighter.ts",
       "default": "./dist/freighter.js",

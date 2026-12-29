@@ -15,7 +15,6 @@ export type EthereumWindowProvider = BrowserProvider & {
   isBinance?: boolean;
   isBraveWallet?: boolean;
   isCoinbaseWallet?: boolean;
-  isExodus?: boolean;
   isMetaMask?: boolean;
   isOkxWallet?: boolean;
   isRabby?: boolean;
@@ -45,7 +44,6 @@ export enum WalletOption {
   COSMOSTATION = "COSMOSTATION",
   CTRL = "CTRL",
   EIP6963 = "EIP6963",
-  EXODUS = "EXODUS",
   FREIGHTER = "FREIGHTER",
   KEEPKEY = "KEEPKEY",
   KEEPKEY_BEX = "KEEPKEY_BEX",
