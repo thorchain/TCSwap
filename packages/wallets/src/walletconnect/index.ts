@@ -44,7 +44,7 @@ import type { WalletconnectOptions, WalletconnectTarget } from "./types";
 export * from "./constants";
 export { isWalletconnectDismissed } from "./helpers";
 export { onWalletconnectDisconnect } from "./sessions";
-export { oathWalletconnectTarget } from "./targetWallet";
+export { oathWalletconnectTarget, unstoppableWalletconnectTarget } from "./targetWallet";
 export * from "./types";
 
 export const walletconnectWallet = createWallet({

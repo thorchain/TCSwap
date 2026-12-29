@@ -10,6 +10,18 @@ export const oathWalletconnectTarget: WalletconnectTarget = {
   name: "Oath Wallet",
 };
 
+/** iOS and Android wallet; both apps take `unstoppable.money://wc?uri=…`. The selector supplies its own local icon URL. */
+export const unstoppableWalletconnectTarget: WalletconnectTarget = {
+  app: {
+    android: "https://play.google.com/store/apps/details?id=io.horizontalsystems.bankwallet",
+    ios: "https://apps.apple.com/app/id1447619907",
+  },
+  homepage: "https://unstoppable.money",
+  id: "unstoppable",
+  mobile: { native: "unstoppable.money://" },
+  name: "Unstoppable Wallet",
+};
+
 type Controllers = Pick<typeof ModalCore, "ConfigCtrl" | "RouterCtrl">;
 
 export function targetWalletPresentation(
@@ -22,6 +34,11 @@ export function targetWalletPresentation(
 
   const ios =
     /iPhone|iPad|iPod/.test(device.userAgent) || (device.platform === "MacIntel" && device.maxTouchPoints > 1);
+  // Only a wallet that names its Android app: an iOS-only one is scanned from an Android phone like from a desktop.
+  const playStore = !ios && /Android/i.test(device.userAgent) ? wallet.app.android : undefined;
+  // The hand-off view's store button opens `app.ios`, whatever the platform.
+  const routed = playStore ? { ...wallet, app: { ...wallet.app, ios: playStore } } : wallet;
+  const handoff = ios || !!playStore;
   return {
     dispose() {
       RouterCtrl.reset("ConnectWallet");
@@ -30,8 +47,8 @@ export function targetWalletPresentation(
     },
     // Modal 2.7 synchronously resets its route on each open. Select the requested view before it renders.
     route(hasUri: boolean) {
-      RouterCtrl.setData({ Wallet: wallet });
-      RouterCtrl.reset(ios && hasUri ? "MobileConnecting" : "MobileQrcodeConnecting");
+      RouterCtrl.setData({ Wallet: routed });
+      RouterCtrl.reset(handoff && hasUri ? "MobileConnecting" : "MobileQrcodeConnecting");
     },
   };
 }

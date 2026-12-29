@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, test } from "bun:test";
 import * as core from "@walletconnect/modal-core";
-import { oathWalletconnectTarget, targetWalletPresentation } from "../targetWallet";
+import { oathWalletconnectTarget, targetWalletPresentation, unstoppableWalletconnectTarget } from "../targetWallet";
 
 const uri = "wc:fixture@2?relay-protocol=irn&symKey=fixture";
 const desktop = { maxTouchPoints: 0, platform: "MacIntel", userAgent: "Macintosh" };
@@ -49,4 +49,36 @@ describe("direct WalletConnect pairing", () => {
       expect(core.ConfigCtrl.state.walletImages).toEqual({ other: "/other.svg" });
     });
   }
+
+  test("a wallet with an Android app is handed the pairing on Android, with its Play Store page as the download", async () => {
+    const withAndroid = { ...unstoppableWalletconnectTarget, iconUrl: "/wallets/unstoppable.svg" };
+    const playStore = withAndroid.app.android;
+    const android = { ...desktop, platform: "Linux armv81", userAgent: "Mozilla/5.0 (Linux; Android 15)" };
+    core.OptionsCtrl.setIsUiLoaded(true);
+    core.OptionsCtrl.setIsDataLoaded(true);
+
+    for (const [device, view, download] of [
+      [android, "MobileConnecting", playStore],
+      [{ ...desktop, platform: "iPhone", userAgent: "iPhone" }, "MobileConnecting", withAndroid.app.ios],
+      [desktop, "MobileQrcodeConnecting", withAndroid.app.ios],
+    ] as const) {
+      const presentation = targetWalletPresentation(core, withAndroid, device);
+      try {
+        await core.ModalCtrl.open();
+        presentation.route(false);
+        expect(core.RouterCtrl.state.view).toBe("MobileQrcodeConnecting");
+
+        await core.ModalCtrl.open({ uri });
+        presentation.route(true);
+        expect(core.RouterCtrl.state.view).toBe(view);
+        expect(core.RouterCtrl.state.data?.Wallet?.app?.ios).toBe(download);
+        expect(core.CoreUtil.formatNativeUrl(withAndroid.mobile.native, uri, withAndroid.name)).toBe(
+          `unstoppable.money://wc?uri=${encodeURIComponent(uri)}`,
+        );
+      } finally {
+        core.ModalCtrl.close();
+        presentation.dispose();
+      }
+    }
+  });
 });

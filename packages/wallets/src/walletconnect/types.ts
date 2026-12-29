@@ -7,12 +7,15 @@ export interface ClientMetadata {
   icons: string[];
 }
 
-/** A mobile wallet that can open a WalletConnect pairing on iOS, or scan it on another device. */
+/**
+ * A mobile wallet that can open a WalletConnect pairing on iOS, or scan it on another device. With `app.android`
+ * (its Play Store page) the pairing is handed to the app on Android too, through the same `mobile.native` scheme.
+ */
 export interface WalletconnectTarget {
   id: string;
   name: string;
   homepage?: string;
-  app: { ios: string };
+  app: { ios: string; android?: string };
   mobile: { native: string; universal?: string };
   iconUrl?: string;
 }
