@@ -1,5 +1,11 @@
 <!-- Modifications © 2025 Magic Systems. -->
 
+## 4.3.41
+
+### Patch Changes
+
+- Hand a targeted WalletConnect pairing to the wallet's app on Android when the target names its Android app (`app.android`), instead of showing a QR code on the phone, and add an Unstoppable Wallet preset (`unstoppableWalletconnectTarget`).
+
 ## 4.3.40
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 <!-- Modifications © 2025 Horizontal Systems. -->
 
+## 4.2.41
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tcswap/wallets@4.3.41
+  - @tcswap/core@4.1.41
+
 ## 4.2.40
 
 ### Patch Changes
