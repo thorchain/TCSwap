@@ -22,6 +22,18 @@ export const unstoppableWalletconnectTarget: WalletconnectTarget = {
   name: "Unstoppable Wallet",
 };
 
+/** iOS and Android wallet; both apps take `thorwallet://wc?uri=…`. The selector supplies its own local icon URL. */
+export const thorwalletWalletconnectTarget: WalletconnectTarget = {
+  app: {
+    android: "https://play.google.com/store/apps/details?id=defisuisse.thorwallet",
+    ios: "https://apps.apple.com/app/id1592064324",
+  },
+  homepage: "https://www.thorwallet.org",
+  id: "thorwallet",
+  mobile: { native: "thorwallet://" },
+  name: "THORWallet",
+};
+
 type Controllers = Pick<typeof ModalCore, "ConfigCtrl" | "RouterCtrl">;
 
 export function targetWalletPresentation(
