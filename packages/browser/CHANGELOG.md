@@ -1,5 +1,15 @@
 # @tcswap/browser
 
+## 4.1.42
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tcswap/wallets@4.3.42
+  - @tcswap/helpers@4.5.31
+  - @tcswap/core@4.1.42
+  - @tcswap/plugins@4.2.36
+
 ## 4.1.41
 
 ### Patch Changes

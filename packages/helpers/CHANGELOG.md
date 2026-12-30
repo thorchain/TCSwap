@@ -1,5 +1,11 @@
 <!-- Modifications © 2025 Horizontal Systems. -->
 
+## 4.5.31
+
+### Patch Changes
+
+- Add THORWallet and remove Exodus
+
 ## 4.5.30
 
 ### Patch Changes

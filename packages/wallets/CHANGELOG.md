@@ -1,5 +1,19 @@
 <!-- Modifications © 2025 Magic Systems. -->
 
+## 4.3.42
+
+### Patch Changes
+
+- Add THORWallet and remove Exodus
+
+- Updated dependencies []:
+  - @tcswap/helpers@4.5.31
+  - @tcswap/wallet-extensions@4.1.39
+  - @tcswap/toolboxes@4.3.36
+  - @tcswap/wallet-core@4.0.75
+  - @tcswap/wallet-hardware@4.2.38
+  - @tcswap/wallet-keystore@4.1.36
+
 ## 4.3.41
 
 ### Patch Changes

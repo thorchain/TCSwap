@@ -1,5 +1,16 @@
 <!-- Modifications © 2025 Horizontal Systems. -->
 
+## 4.1.39
+
+### Patch Changes
+
+- Add THORWallet and remove Exodus
+
+- Updated dependencies []:
+  - @tcswap/helpers@4.5.31
+  - @tcswap/toolboxes@4.3.36
+  - @tcswap/wallet-core@4.0.75
+
 ## 4.1.38
 
 ### Patch Changes

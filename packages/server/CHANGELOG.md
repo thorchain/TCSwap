@@ -1,5 +1,15 @@
 <!-- Modifications © 2025 Horizontal Systems. -->
 
+## 4.0.80
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tcswap/helpers@4.5.31
+  - @tcswap/tokens@4.1.5
+  - @tcswap/toolboxes@4.3.36
+  - @tcswap/wallet-keystore@4.1.36
+
 ## 4.0.79
 
 ### Patch Changes

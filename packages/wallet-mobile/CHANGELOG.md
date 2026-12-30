@@ -1,5 +1,13 @@
 <!-- Modifications © 2025 Horizontal Systems. -->
 
+## 4.0.80
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tcswap/helpers@4.5.31
+  - @tcswap/toolboxes@4.3.36
+
 ## 4.0.79
 
 ### Patch Changes

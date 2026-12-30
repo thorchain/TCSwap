@@ -1,5 +1,13 @@
 # @tcswap/plugins
 
+## 4.2.36
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tcswap/helpers@4.5.31
+  - @tcswap/toolboxes@4.3.36
+
 ## 4.2.35
 
 ### Patch Changes
