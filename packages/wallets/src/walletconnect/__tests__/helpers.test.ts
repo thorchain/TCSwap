@@ -54,6 +54,7 @@ describe("getNamespaces", () => {
     expect(namespaces.cosmos?.chains).toEqual([
       "cosmos:thorchain-1",
       "cosmos:thorchain",
+      "cosmos:thorchain-mainnet-v1",
       "cosmos:mayachain-mainnet-v1",
     ]);
     expect(namespaces.tron?.chains).toEqual(["tron:0x2b6653dc"]);

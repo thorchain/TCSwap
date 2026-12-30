@@ -12,6 +12,8 @@ export const AVALANCHE_MAINNET_ID = "eip155:43114";
 export const THORCHAIN_MAINNET_ID = "cosmos:thorchain-1";
 // What this connector used to ask for; still offered so a wallet keyed on it keeps working.
 export const THORCHAIN_LEGACY_ID = "cosmos:thorchain";
+/** The id THORWallet lists in WalletConnect's wallet registry, beside `cosmos:mayachain-mainnet-v1`. */
+export const THORCHAIN_MAINNET_V1_ID = "cosmos:thorchain-mainnet-v1";
 export const COSMOS_HUB_MAINNET_ID = "cosmos:cosmoshub-4";
 export const KUJIRA_MAINNET_ID = "cosmos:kaiyo-1";
 export const MAYACHAIN_MAINNET_ID = "cosmos:mayachain-mainnet-v1";

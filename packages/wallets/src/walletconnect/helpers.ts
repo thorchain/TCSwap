@@ -24,6 +24,7 @@ import {
   POLYGON_MAINNET_ID,
   THORCHAIN_LEGACY_ID,
   THORCHAIN_MAINNET_ID,
+  THORCHAIN_MAINNET_V1_ID,
   TRON_MAINNET_ID,
   XLAYER_MAINNET_ID,
 } from "./constants";
@@ -50,7 +51,7 @@ export const chainToChainIds = (chain: Chain): string[] => {
     case Chain.Ethereum:
       return [ETHEREUM_MAINNET_ID];
     case Chain.THORChain:
-      return [THORCHAIN_MAINNET_ID, THORCHAIN_LEGACY_ID];
+      return [THORCHAIN_MAINNET_ID, THORCHAIN_LEGACY_ID, THORCHAIN_MAINNET_V1_ID];
     case Chain.Arbitrum:
       return [ARBITRUM_ONE_MAINNET_ID];
     case Chain.Optimism:
